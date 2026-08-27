@@ -1,437 +1,121 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:8b5cf6&height=220&section=header&text=EFEMENA%20FESTUS&fontSize=55&fontColor=ffffff&fontAlignY=35&desc=SOFTWARE%20%2B%20HARDWARE%20%2B%20ROBOTICS&descAlignY=58&descSize=18" width="100%"/>">_ efemena.festus"
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:8b5cf6&height=200&section=header&text=EFEMENA%20FESTUS&fontSize=52&fontColor=ffffff&fontAlignY=35&desc=SOFTWARE%20%C3%97%20HARDWARE%20%C3%97%20ROBOTICS&descAlignY=58&descSize=17" width="100%"/>Software Engineer · Mechatronics Engineer · Robotics Builder
 
-Full-Stack Developer · Hardware Engineer · Robotics Builder
+I build intelligent systems where software meets the physical world.
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=700&color=6366F1&center=true&vCenter=true&width=850&lines=I+build+software+that+controls+systems.;I+design+hardware+that+moves.;I+engineer+robots+that+do.;AI+%C3%97+Robotics+%C3%97+Embedded+Systems;Turning+ideas+into+physical+systems." /><br/><a href="https://github.com/Festivemena">
-<img src="https://img.shields.io/github/followers/Festivemena?style=for-the-badge&logo=github&label=FOLLOWERS" />
-</a>
-&nbsp;
-<a href="mailto:oxfestus@proton.me">
-<img src="https://img.shields.io/badge/CONTACT-6366F1?style=for-the-badge&logo=protonmail&logoColor=white" />
-</a>
-&nbsp;
-<img src="https://komarev.com/ghpvc/?username=Festivemena&style=for-the-badge&color=6366f1&label=PROFILE+VIEWS" /></div>---
-
-<div align="center">«I don't just write code. I build systems.»
-
-Software is the brain.
-Hardware is the body.
-Engineering makes them work together.
+"GitHub" (https://github.com/Festivemena) · "Portfolio" (https://innov8-me.vercel.app) · "Email" (mailto:oxfestus@proton.me)
 
 </div>---
 
-"01 // WHO AM I?"
+"ABOUT"
 
-I'm Efemena Festus — a builder working across the boundaries of software engineering, electronics, embedded systems, mechanical design, and robotics.
+I'm Efemena Festus, a builder working across software engineering, embedded systems, electronics, and robotics.
 
-I enjoy taking an idea from:
+I enjoy taking ideas from concept → design → prototype → working system.
 
-                    ┌─────────────┐
-                    │    IDEA     │
-                    └──────┬──────┘
-                           ↓
-                    ┌─────────────┐
-                    │   DESIGN    │
-                    └──────┬──────┘
-                           ↓
-              ┌────────────┴────────────┐
-              ↓                         ↓
-       ┌─────────────┐           ┌─────────────┐
-       │   SOFTWARE  │           │   HARDWARE  │
-       │             │           │             │
-       │ Web / APIs  │           │ PCB / MCU   │
-       │ AI / Cloud  │           │ Sensors     │
-       └──────┬──────┘           └──────┬──────┘
-              │                         │
-              └────────────┬────────────┘
-                           ↓
-                    ┌─────────────┐
-                    │ INTEGRATION │
-                    └──────┬──────┘
-                           ↓
-                    ┌─────────────┐
-                    │  REAL WORLD │
-                    └─────────────┘
+Currently exploring:
 
-The goal is always the same:
-
-Turn ideas into things that actually work.
+"AI × Robotics × Embedded Systems × Motor Control"
 
 ---
 
-"02 // CURRENT OPERATING SYSTEM"
+"SELECTED WORK"
 
-identity:
-  name: "Efemena Festus"
-  role: "Builder / Engineer"
+🤖 TENTS
 
-domains:
-  - Full-Stack Development
-  - Embedded Systems
-  - Robotics
-  - IoT
-  - Artificial Intelligence
-  - Mechatronics
-  - Web3
+Robotics · Embedded Systems · Intelligent Machines
 
-current_focus:
-  - Robotic Actuators
-  - Motor Control
-  - FOC
-  - Embedded Systems
-  - AI + Robotics
-  - Intelligent Machines
+Building systems at the intersection of software, electronics and physical machines.
 
-philosophy:
-  - Build
-  - Test
-  - Break
-  - Understand
-  - Improve
-  - Repeat
-
-status: "BUILDING"
+"Robotics" "Embedded" "Control" "Mechatronics"
 
 ---
 
-"03 // THE STACK"
+⛓️ NEAR Studio
 
-<div align="center">"SOFTWARE"
+Developer Tools · Web3 · NEAR Protocol
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,tailwind,mongodb,git,github,figma" /><br/>"TypeScript" · "JavaScript" · "React" · "Next.js" · "Node.js"
-"Express" · "TailwindCSS" · "MongoDB" · "REST APIs" · "Git"
+An all-in-one developer toolkit designed to simplify building on NEAR.
 
----
+"TypeScript" "React" "NEAR" "Web3" "Developer Experience"
 
-"HARDWARE"
-
-<img src="https://skillicons.dev/icons?i=arduino,raspberrypi" /><br/>"ESP32" · "Arduino" · "Embedded C/C++" · "Sensors" · "IoT"
-"PCB Design" · "KiCad" · "FreeCAD" · "Electronics"
+"View Repository →" (https://github.com/Festivemena/NearStudio)
 
 ---
 
-"ROBOTICS & CONTROL"
+⚔️ eXhibot NG
 
-"BLDC" · "PMSM" · "FOC" · "Motor Control" · "Magnetic Encoders"
+Competitive Robotics · Engineering
 
-"Actuators" · "QDD" · "Gearboxes" · "Quadrupeds" · "Mechatronics"
+A Nigerian robotics ecosystem focused on competitive robotics and building engineering culture.
 
----
+"Robotics" "Electronics" "Embedded Systems" "Mechanical Design"
 
-"EXPLORING"
-
-"Artificial Intelligence" · "Computer Vision" · "Autonomous Systems"
-
-"Embedded AI" · "Robotic Actuators" · "Advanced Motor Controllers"
-
-</div>---
-
-"04 // BUILT & BUILDING"
-
-🤖 eXhibot NG
-
-"ROBOTICS / ENGINEERING / COMPETITION"
-
-<a href="https://www.exhibot.ng">
-<img src="https://img.shields.io/badge/EXPLORE-eXhibot%20NG-6366F1?style=for-the-badge" />
-</a>A Nigerian BattleBots-style robotics ecosystem focused on competitive robotics, engineering, and building a culture around machines.
-
-The interesting part isn't just the robot.
-
-It's the engineering stack underneath it:
-
-                  ROBOT
-                    │
-        ┌───────────┼───────────┐
-        ↓           ↓           ↓
-    MECHANICAL   ELECTRICAL   SOFTWARE
-        │           │           │
-     Chassis      Motors       Control
-     Gearboxes    Drivers      Telemetry
-     Actuators    Sensors      Interface
-        │           │           │
-        └───────────┼───────────┘
-                    ↓
-               INTELLIGENT
-                 MACHINE
-
-Exploring:
-"Combat Robotics" · "Custom Actuators" · "Motor Control" · "Embedded Systems" · "Mechanical Engineering"
-
----
-
-⚙️ Custom Robotic Actuator
-
-"MECHATRONICS / MOTOR CONTROL / EMBEDDED"
-
-One of my current engineering directions is developing custom robotic actuators from the ground up.
-
-That means working across:
-
-MOTOR
-  ↓
-MAGNETIC SYSTEM
-  ↓
-POSITION SENSING
-  ↓
-3-PHASE POWER STAGE
-  ↓
-FOC CONTROLLER
-  ↓
-GEAR REDUCTION
-  ↓
-ACTUATOR
-  ↓
-ROBOT
-
-Areas of exploration include:
-
-- Custom BLDC / PMSM systems
-- Magnetic encoders
-- Field-Oriented Control
-- Custom motor controllers
-- QDD architectures
-- Planetary gearboxes
-- Quadruped robotics
-
-The objective:
-
-«Build the actuator instead of just buying one.»
+"Explore eXhibot →" (https://www.exhibot.ng)
 
 ---
 
 ♻️ Binz
 
-"IoT / AI / SMART WASTE"
+IoT · AI · Smart Infrastructure
 
-<a href="https://www.binz.byhavi.tech">
-<img src="https://img.shields.io/badge/LIVE-Binz-6366F1?style=for-the-badge" />
-</a>A smart waste-management platform connecting physical infrastructure to intelligent software.
+An intelligent waste-management system connecting sensors, embedded hardware, cloud infrastructure and AI.
 
-SENSORS
-   │
-   ↓
-ESP32
-   │
-   ↓
-DATA
-   │
-   ↓
-CLOUD
-   │
-   ├──────────────┐
-   ↓              ↓
-DASHBOARD        AI
-   │              │
-   └───────┬──────┘
-           ↓
-     SMART DECISIONS
+"ESP32" "IoT" "Sensors" "Cloud" "AI"
 
-Stack:
-"ESP32" · "IoT" · "Sensors" · "AI" · "Cloud" · "Real-Time Data"
+"Visit Binz →" (https://www.binz.byhavi.tech)
 
 ---
 
-⛓️ Near Studio
+⚙️ Robotic Actuator
 
-"WEB3 / DEVELOPER EXPERIENCE"
+Motor Control · FOC · Mechatronics
 
-<a href="https://github.com/Festivemena/NearStudio">
-<img src="https://img.shields.io/badge/GITHUB-NEAR%20STUDIO-181717?style=for-the-badge&logo=github" />
-</a>An all-in-one developer toolkit designed to simplify development on NEAR Protocol.
+Currently exploring custom robotic actuators from the motor and magnetic encoder to the controller and gearbox.
 
-The idea:
+"BLDC" "PMSM" "FOC" "Encoders" "QDD" "Gearboxes"
 
-CREATE
-  ↓
-BUILD
-  ↓
-TEST
-  ↓
-DEPLOY
-  ↓
-INTERACT
-
-Focus:
-"NEAR Protocol" · "Smart Contracts" · "Web3" · "Developer Tools"
+«Build the actuator. Don't just buy it.»
 
 ---
 
-"05 // THE ENGINEERING MINDSET"
+"STACK"
 
-<div align="center">"BUILD → BREAK → DEBUG → LEARN → ITERATE"
+<div align="center"><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,mongodb,tailwind,arduino,raspberrypi,git,github,figma" /><br/><br/>
 
-</div>I don't believe engineering should stop at theory.
+Software
+TypeScript · JavaScript · React · Next.js · Node.js · Express · MongoDB
 
-A schematic should become a PCB.
+Embedded & Hardware
+ESP32 · Arduino · C/C++ · KiCad · FreeCAD · Sensors · PCB Design
 
-A CAD model should become a physical part.
+Robotics & Control
+BLDC · PMSM · FOC · Motor Control · Magnetic Encoders · Actuators
 
-A motor controller should spin a motor.
+</div>---
 
-An API should control something useful.
+"CURRENTLY BUILDING"
 
-A robot should actually move.
+ROBOTICS
+  ├── Robotic Actuators
+  ├── Motor Controllers
+  ├── FOC
+  └── Intelligent Machines
 
-That's the kind of engineering I enjoy.
-
----
-
-"06 // THE LAB"
-
-╔══════════════════════════════════════════════════════════════╗
-║                        EFEMENA LAB                           ║
-╠══════════════════════════════════════════════════════════════╣
-║                                                              ║
-║  🧠 AI                       🤖 ROBOTICS                     ║
-║  ├─ Intelligent Systems     ├─ Actuators                   ║
-║  ├─ Computer Vision         ├─ Motor Control                ║
-║  └─ Automation              ├─ Quadrupeds                   ║
-║                             └─ Mechatronics                 ║
-║                                                              ║
-║  ⚡ EMBEDDED                 🔌 ELECTRONICS                  ║
-║  ├─ ESP32                   ├─ PCB Design                    ║
-║  ├─ Firmware                ├─ Power Electronics             ║
-║  ├─ Sensors                 ├─ Encoders                     ║
-║  └─ IoT                     └─ Motor Drivers                 ║
-║                                                              ║
-║  🌐 SOFTWARE                 ⚙️ MECHANICAL                   ║
-║  ├─ Web                     ├─ CAD                           ║
-║  ├─ Mobile                  ├─ Gearboxes                     ║
-║  ├─ APIs                    ├─ Mechanisms                    ║
-║  └─ Cloud                   └─ Prototyping                   ║
-║                                                              ║
-╚══════════════════════════════════════════════════════════════╝
+SOFTWARE
+  ├── AI Systems
+  ├── Developer Tools
+  └── Automation
 
 ---
 
-"07 // HOW I THINK"
+"GITHUB"
 
-I like difficult problems.
+<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=Festivemena&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" /><br/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Festivemena&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" /></div>---
 
-Not because they're difficult.
+<div align="center">SOFTWARE × HARDWARE × INTELLIGENCE
 
-Because difficult problems force different disciplines to talk to each other.
+Don't just write code. Build systems.
 
-A robotics problem might require:
+"GitHub" (https://github.com/Festivemena) · "X" (https://twitter.com/OxF3stus_29) · "Portfolio" (https://innov8-me.vercel.app) · "Email" (mailto:oxfestus@proton.me)
 
-"Physics"
-
-↓
-
-"Mechanical Design"
-
-↓
-
-"Electronics"
-
-↓
-
-"Firmware"
-
-↓
-
-"Control Theory"
-
-↓
-
-"Software"
-
-↓
-
-"AI"
-
-↓
-
-"Product Design"
-
-That intersection is where I like working.
-
----
-
-"08 // PROJECT PIPELINE"
-
-       ┌──────────────┐
-       │     IDEA     │
-       └──────┬───────┘
-              ↓
-       ┌──────────────┐
-       │   RESEARCH   │
-       └──────┬───────┘
-              ↓
-       ┌──────────────┐
-       │    DESIGN    │
-       └──────┬───────┘
-              ↓
-     ┌────────┴────────┐
-     ↓                 ↓
- SOFTWARE           HARDWARE
-     │                 │
-     └────────┬────────┘
-              ↓
-       ┌──────────────┐
-       │   PROTOTYPE  │
-       └──────┬───────┘
-              ↓
-       ┌──────────────┐
-       │     TEST     │
-       └──────┬───────┘
-              ↓
-       ┌──────────────┐
-       │    BREAK     │
-       └──────┬───────┘
-              ↓
-       ┌──────────────┐
-       │   ITERATE    │
-       └──────┬───────┘
-              ↓
-       ┌──────────────┐
-       │     SHIP     │
-       └──────────────┘
-
----
-
-"09 // GITHUB TELEMETRY"
-
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=Festivemena&show_icons=true&count_private=true&hide_border=true&theme=tokyonight&rank_icon=github" /><br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=Festivemena&theme=tokyonight&hide_border=true" /><br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Festivemena&layout=compact&langs_count=10&hide_border=true&theme=tokyonight" /></div>---
-
-"10 // CONTRIBUTION MATRIX"
-
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Festivemena&theme=tokyo-night&hide_border=true&area=true&custom_title=EFEMENA%20//%20ACTIVITY%20MATRIX" width="100%" /></div>---
-
-"11 // CONNECT"
-
-<div align="center">Have an ambitious idea?
-
-Let's build something real.
-
-<br/><a href="mailto:oxfestus@proton.me">
-<img src="https://img.shields.io/badge/EMAIL-oxfestus%40proton.me-6366F1?style=for-the-badge&logo=protonmail&logoColor=white" />
-</a><a href="https://github.com/Festivemena">
-<img src="https://img.shields.io/badge/GITHUB-Festivemena-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a><a href="https://twitter.com/OxF3stus_29">
-<img src="https://img.shields.io/badge/X-%40OxF3stus__29-000000?style=for-the-badge&logo=x&logoColor=white" />
-</a><a href="https://innov8-me.vercel.app">
-<img src="https://img.shields.io/badge/PORTFOLIO-INNOV8-6366F1?style=for-the-badge&logo=vercel&logoColor=white" />
-</a></div>---
-
-<div align="center">"> SYSTEM STATUS"
-
-┌──────────────────────────────────────┐
-│                                      │
-│   STATUS      ● ONLINE               │
-│   MODE        BUILDING               │
-│   FOCUS       INTELLIGENT MACHINES   │
-│   MISSION     MAKE SOMETHING REAL    │
-│                                      │
-└──────────────────────────────────────┘
-
-SOFTWARE × HARDWARE × INTELLIGENCE
-
-<br/>«Don't just write code. Build systems.»
-
-<br/><img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:8b5cf6&height=120&section=footer" width="100%"/></div>
+</div>
