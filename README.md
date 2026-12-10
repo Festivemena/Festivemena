@@ -1,6 +1,8 @@
-<div align="center"><img src="./assets/oxf3stus-fox.png" width="210" alt="OxF3stus Red Fox Mascot" />OXF3STUS
-
-SOFTWARE ENGINEER · HARDWARE ENGINEER · ROBOTICS BUILDER
+<div align="center"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./full%20(%20white%20).png">
+  <source media="(prefers-color-scheme: light)" srcset="./full%20(%20stroke%20).png">
+  <img src="./full%20(%20stroke%20).png" width="300" alt="OxF3stus Logo">
+</picture><br/><img src="./red%20mascot.png" width="190" alt="OxF3stus Red Fox Mascot"><br/>SOFTWARE ENGINEER · HARDWARE ENGINEER · ROBOTICS BUILDER
 
 Engineering beyond boundaries.
 
@@ -13,12 +15,12 @@ Building intelligent software, developing hardware systems, and bringing robotic
 <img src="https://img.shields.io/badge/GITHUB-171717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://x.com/OxF3stus">
-<img src="https://img.shields.io/badge/X-171717?style=for-the-badge&logo=x&logoColor=white" />
+<img src="https://img.shields.io/badge/FOLLOW-171717?style=for-the-badge&logo=x&logoColor=white" />
 </a><br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=Festivemena&style=flat-square&color=ED1C24&label=PROFILE+VIEWS" /></div>---
 
-"// 01. INTRODUCTION"
+"01 / ABOUT ME"
 
 I'm Efemena Festus, a Mechatronics Engineering graduate and multidisciplinary builder passionate about the intersection of software, hardware and intelligent systems.
 
@@ -26,17 +28,15 @@ I enjoy engineering solutions that extend beyond the screen — from developing 
 
 My approach combines software engineering principles with practical engineering, allowing me to explore problems from both digital and physical perspectives.
 
-I build things. I break things. I understand how they work. Then I make them better.
+I build things. I understand how they work. Then I make them better.
 
 ---
 
-"// 02. ENGINEERING DOMAINS"
+"02 / ENGINEERING DOMAINS"
 
 <table>
 <tr>
-<td width="33%" valign="top">🔴 SOFTWARE
-
-Building digital products and intelligent systems.
+<td width="33%" valign="top"><h3 align="center">SOFTWARE</h3>Building digital products and intelligent systems.
 
 - Full-Stack Development
 - Backend Engineering
@@ -47,9 +47,7 @@ Building digital products and intelligent systems.
 - Automation
 
 </td>
-<td width="33%" valign="top">⚙️ HARDWARE
-
-Designing and developing electronic systems.
+<td width="33%" valign="top"><h3 align="center">HARDWARE</h3>Designing and developing electronic systems.
 
 - Embedded Systems
 - PCB Design
@@ -60,9 +58,7 @@ Designing and developing electronic systems.
 - Prototyping
 
 </td>
-<td width="33%" valign="top">🤖 ROBOTICS
-
-Connecting intelligence with the physical world.
+<td width="33%" valign="top"><h3 align="center">ROBOTICS</h3>Connecting intelligence with the physical world.
 
 - Robotics Development
 - Control Systems
@@ -76,21 +72,29 @@ Connecting intelligence with the physical world.
 </tr>
 </table>---
 
-"// 03. TECHNOLOGY ARSENAL"
+"03 / TECHNOLOGY ARSENAL"
 
 Software Engineering
 
-<img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,express,tailwind,vite&theme=dark" />Embedded Systems & Electronics
+<p>
+<img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,express,tailwind,vite&theme=dark" />
+</p>Embedded Systems & Electronics
 
-<img src="https://skillicons.dev/icons?i=c,cpp,arduino,raspberrypi&theme=dark" />ESP32 · STM32 · ESP-IDF · KiCad · Proteus · FreeCAD
+<p>
+<img src="https://skillicons.dev/icons?i=c,cpp,arduino,raspberrypi&theme=dark" />
+</p>ESP32 · STM32 · ESP-IDF · KiCad · Proteus · FreeCAD
 
 Databases & Infrastructure
 
-<img src="https://skillicons.dev/icons?i=supabase,postgres,mongodb,firebase,git,github,docker,vercel&theme=dark" />Design & Development Tools
+<p>
+<img src="https://skillicons.dev/icons?i=supabase,postgres,mongodb,firebase,git,github,docker,vercel&theme=dark" />
+</p>Design & Development Tools
 
-<img src="https://skillicons.dev/icons?i=figma,blender,vscode,linux&theme=dark" />---
+<p>
+<img src="https://skillicons.dev/icons?i=figma,blender,vscode,linux&theme=dark" />
+</p>---
 
-"// 04. SELECTED PROJECTS"
+"04 / SELECTED PROJECTS"
 
 🔴 TAG — Prediction Markets
 
@@ -100,7 +104,7 @@ Exploring market creation, automated market makers, probability pricing, trading
 
 "React" "TypeScript" "Node.js" "Express" "PostgreSQL" "Supabase"
 
-"Explore Project →" (https://tag-rho-five.vercel.app/)
+"Explore TAG →" (https://tag-rho-five.vercel.app/)
 
 ---
 
@@ -132,13 +136,13 @@ Developing electromechanical robotic systems involving wireless control, motor d
 
 ---
 
-"// 05. GITHUB ANALYTICS"
+"05 / GITHUB ANALYTICS"
 
 <div align="center"><img src="https://github-readme-stats.vercel.app/api?username=Festivemena&show_icons=true&hide_border=true&bg_color=080808&title_color=ED1C24&icon_color=ED1C24&text_color=FFFFFF&rank_icon=github" width="49%" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Festivemena&layout=compact&hide_border=true&bg_color=080808&title_color=ED1C24&text_color=FFFFFF" width="49%" /><br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=Festivemena&theme=dark&hide_border=true&background=080808&ring=ED1C24&fire=ED1C24&currStreakLabel=ED1C24" width="80%" /></div>---
+<img src="https://streak-stats.demolab.com?user=Festivemena&theme=dark&hide_border=true&background=080808&ring=ED1C24&fire=ED1C24&currStreakLabel=ED1C24" width="85%" /></div>---
 
-"// 06. ENGINEERING MINDSET"
+"06 / ENGINEERING MINDSET"
 
 <div align="center">THINK DIFFERENTLY.
 
@@ -152,7 +156,7 @@ I believe the most interesting innovations happen where disciplines intersect.
 
 ---
 
-"// 07. CONNECT"
+"07 / CONNECT"
 
 Interested in engineering, technology, robotics, automation, open-source development and building things that matter.
 
@@ -162,12 +166,12 @@ Let's connect and create something meaningful.
 <img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-ED1C24?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a><br/><br/>
 
-<a href="https://github.com/Festivemena">GITHUB</a>  · 
-<a href="https://x.com/OxF3stus">X</a>  · 
+<a href="https://github.com/Festivemena">GITHUB</a> ·
+<a href="https://x.com/OxF3stus">X</a> ·
 <a href="https://oxf3stus.exhibot.cc/">PORTFOLIO</a>
 
 <br/><br/>
 
 OXF3STUS © ENGINEERING WHAT'S NEXT.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:800000,50:ED1C24,100:080808&height=100&section=footer" width="100%" /></div>
+<br/><img src="https://capsule-render.vercel.app/api?type=waving&color=0:800000,50:ED1C24,100:080808&height=100&section=footer" width="100%" /></div>
