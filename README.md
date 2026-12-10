@@ -1,64 +1,74 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:101820,100:00D9FF&height=190&section=header&text=OXF3STUS&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20%7C%20HARDWARE%20%7C%20ROBOTICS&descSize=15&descAlignY=58&descColor=00D9FF" width="100%" /><br/>Engineering ideas into reality.
+<div align="center"><img src="./assets/oxf3stus-fox.png" width="210" alt="OxF3stus Red Fox Mascot" />OXF3STUS
 
-Building software, designing intelligent hardware, and exploring the intersection of technology and the physical world.
+SOFTWARE ENGINEER · HARDWARE ENGINEER · ROBOTICS BUILDER
+
+Engineering beyond boundaries.
+
+Building intelligent software, developing hardware systems, and bringing robotics to life.
 
 <br/><a href="https://oxf3stus.exhibot.cc/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=000000" />
+<img src="https://img.shields.io/badge/PORTFOLIO-ED1C24?style=for-the-badge&logo=firefoxbrowser&logoColor=white" />
 </a>
 <a href="https://github.com/Festivemena">
-  <img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GITHUB-171717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="https://x.com/OxF3stus_29">
-  <img src="https://img.shields.io/badge/FOLLOW-000000?style=for-the-badge&logo=x&logoColor=white" />
+<a href="https://x.com/OxF3stus">
+<img src="https://img.shields.io/badge/X-171717?style=for-the-badge&logo=x&logoColor=white" />
 </a><br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Festivemena&label=PROFILE%20VIEWS&color=00D9FF&style=flat-square" /></div>---
+<img src="https://komarev.com/ghpvc/?username=Festivemena&style=flat-square&color=ED1C24&label=PROFILE+VIEWS" /></div>---
 
-"01" — About Me
+"// 01. INTRODUCTION"
 
-I'm Efemena Festus, a multidisciplinary engineer passionate about building technology that bridges the digital and physical worlds.
+I'm Efemena Festus, a Mechatronics Engineering graduate and multidisciplinary builder passionate about the intersection of software, hardware and intelligent systems.
 
-With a background in Mechatronics Engineering and a strong foundation in software development, I explore problems across multiple engineering domains.
+I enjoy engineering solutions that extend beyond the screen — from developing full-stack applications and backend infrastructure to designing embedded systems and experimenting with robotics.
 
-My work revolves around three major areas:
+My approach combines software engineering principles with practical engineering, allowing me to explore problems from both digital and physical perspectives.
 
-- Software Engineering: Building scalable applications, backend systems, APIs and intelligent digital products.
-- Hardware Engineering: Designing electronic systems, developing embedded solutions and working with microcontrollers.
-- Robotics & Automation: Bringing software and hardware together to create intelligent, autonomous and interactive systems.
-
-I enjoy taking ideas from concept to implementation — from writing the first line of code to testing a physical prototype.
-
-Current philosophy: Don't just use technology. Understand it, build it, and push its boundaries.
+I build things. I break things. I understand how they work. Then I make them better.
 
 ---
 
-"02" — Engineering Domains
+"// 02. ENGINEERING DOMAINS"
 
-<table width="100%">
+<table>
 <tr>
-<td width="33%" valign="top"><h3 align="center">SOFTWARE</h3><p align="center">Building the digital infrastructure behind ideas.</p>- Full-Stack Development
+<td width="33%" valign="top">🔴 SOFTWARE
+
+Building digital products and intelligent systems.
+
+- Full-Stack Development
 - Backend Engineering
-- API Architecture
+- API Development
 - AI Integration
 - Web Applications
-- Database Systems
-- Developer Tools
+- Database Architecture
+- Automation
 
 </td>
-<td width="33%" valign="top"><h3 align="center">HARDWARE</h3><p align="center">Engineering the electronics that power innovation.</p>- Embedded Systems
+<td width="33%" valign="top">⚙️ HARDWARE
+
+Designing and developing electronic systems.
+
+- Embedded Systems
 - PCB Design
 - Microcontrollers
-- Electronics Prototyping
+- Electronics
 - Sensor Integration
-- Hardware Development
-- IoT Systems
+- IoT Development
+- Prototyping
 
 </td>
-<td width="33%" valign="top"><h3 align="center">ROBOTICS</h3><p align="center">Making intelligent machines interact with the world.</p>- Robotic Systems
+<td width="33%" valign="top">🤖 ROBOTICS
+
+Connecting intelligence with the physical world.
+
+- Robotics Development
 - Control Systems
-- Industrial Automation
 - Motor Control
 - Sensor Fusion
+- Industrial Automation
 - Autonomous Systems
 - Mechatronics
 
@@ -66,119 +76,98 @@ Current philosophy: Don't just use technology. Understand it, build it, and push
 </tr>
 </table>---
 
-"03" — Technology Stack
+"// 03. TECHNOLOGY ARSENAL"
 
 Software Engineering
 
-<p>
-<img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,express,tailwind,vite&theme=dark" />
-</p>Embedded Systems & Electronics
+<img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,express,tailwind,vite&theme=dark" />Embedded Systems & Electronics
 
-<p>
-<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,cpp,c,python&theme=dark" />
-</p>Working with: ESP32, STM32, Arduino, ESP-IDF, KiCad, Proteus, FreeCAD and embedded communication protocols.
+<img src="https://skillicons.dev/icons?i=c,cpp,arduino,raspberrypi&theme=dark" />ESP32 · STM32 · ESP-IDF · KiCad · Proteus · FreeCAD
 
 Databases & Infrastructure
 
-<p>
-<img src="https://skillicons.dev/icons?i=supabase,postgres,mongodb,firebase,git,github,docker,vercel&theme=dark" />
-</p>Design & Engineering Tools
+<img src="https://skillicons.dev/icons?i=supabase,postgres,mongodb,firebase,git,github,docker,vercel&theme=dark" />Design & Development Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=figma,blender,vscode,linux&theme=dark" />
-</p>---
+<img src="https://skillicons.dev/icons?i=figma,blender,vscode,linux&theme=dark" />---
 
-"04" — Selected Projects & Initiatives
+"// 04. SELECTED PROJECTS"
 
-A selection of projects and engineering initiatives I'm building, contributing to, or exploring.
-
-TAG — Prediction Markets
+🔴 TAG — Prediction Markets
 
 An independent prediction-market platform inspired by the LagosLife ecosystem.
 
-Exploring market creation, automated market makers, probability pricing, trading systems and community-driven forecasting.
+Exploring market creation, automated market makers, probability pricing, trading infrastructure and community-driven forecasting.
 
-Focus: Full-Stack Engineering · Fintech · AMM · Backend Architecture
+"React" "TypeScript" "Node.js" "Express" "PostgreSQL" "Supabase"
 
-"Explore TAG" (https://tag-rho-five.vercel.app/)
-
----
-
-TAG — Assistive Technology
-
-An accessibility-focused hardware initiative exploring intelligent mobility assistance.
-
-Working towards a sensor-driven mobility aid integrating time-of-flight sensing, inertial measurement, haptic feedback and embedded processing.
-
-Focus: Embedded Systems · STM32 · Sensor Fusion · Accessibility Engineering
+"Explore Project →" (https://tag-rho-five.vercel.app/)
 
 ---
 
-MANTIS — Agricultural Robotics
+⚙️ TAG — Assistive Technology
+
+An accessibility-focused engineering initiative developing intelligent mobility assistance.
+
+Exploring sensor-driven navigation using time-of-flight sensing, inertial measurement, haptic feedback and embedded processing.
+
+"STM32" "VL53L5CX" "Embedded C" "Sensor Fusion"
+
+---
+
+🤖 MANTIS — Agricultural Robotics
 
 An agricultural robotics initiative exploring intelligent harvesting and automation.
 
-Combining computer vision, embedded control, mechanical systems and robotics to investigate practical automation solutions for agriculture.
+Combining computer vision, embedded control, mechanical systems and robotics to investigate practical automation for agriculture.
 
-Focus: Robotics · Computer Vision · ESP32 · STM32 · Automation
-
----
-
-Combat Robotics
-
-Developing combat robotics systems involving wireless control, motor drivers, embedded firmware and electromechanical integration.
-
-Focus: ESP-IDF · ESP32 · Motor Control · Bluetooth · Robotics
+"ESP32-S3" "STM32" "Robotics" "Computer Vision"
 
 ---
 
-More Experiments
+⚔️ Combat Robotics
 
-I also explore ideas around:
+Developing electromechanical robotic systems involving wireless control, motor drivers, embedded firmware and hardware integration.
 
-- AI-powered applications and intelligent automation.
-- IoT and connected hardware.
-- Robotics and autonomous control.
-- Developer tools and infrastructure.
-- Experimental electronics and prototyping.
+"ESP-IDF" "ESP32" "Bluetooth" "Motor Control"
 
 ---
 
-"05" — Engineering Philosophy
+"// 05. GITHUB ANALYTICS"
 
-<div align="center">THINK. DESIGN. BUILD. TEST. IMPROVE.
+<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=Festivemena&show_icons=true&hide_border=true&bg_color=080808&title_color=ED1C24&icon_color=ED1C24&text_color=FFFFFF&rank_icon=github" width="49%" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Festivemena&layout=compact&hide_border=true&bg_color=080808&title_color=ED1C24&text_color=FFFFFF" width="49%" /><br/><br/>
 
-</div>I believe engineering is more than knowing how to use tools.
+<img src="https://streak-stats.demolab.com?user=Festivemena&theme=dark&hide_border=true&background=080808&ring=ED1C24&fire=ED1C24&currStreakLabel=ED1C24" width="80%" /></div>---
 
-It's about understanding the underlying systems, identifying problems, experimenting with solutions and continuously improving what already exists.
+"// 06. ENGINEERING MINDSET"
 
-My long-term direction is to become an exceptional systems-oriented engineer, capable of designing and developing complex solutions across software, electronics, embedded systems and robotics.
+<div align="center">THINK DIFFERENTLY.
+
+ENGINEER PRECISELY.
+
+BUILD FEARLESSLY.
+
+</div>My long-term ambition is to become an exceptional systems-oriented engineer, capable of designing and developing complex solutions across software, electronics, embedded systems and robotics.
+
+I believe the most interesting innovations happen where disciplines intersect.
 
 ---
 
-"06" — GitHub Activity
+"// 07. CONNECT"
 
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=Festivemena&show_icons=true&hide_border=true&bg_color=050505&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF&rank_icon=github" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Festivemena&layout=compact&hide_border=true&bg_color=050505&title_color=00D9FF&text_color=FFFFFF" width="49%" /><br/><br/>
+Interested in engineering, technology, robotics, automation, open-source development and building things that matter.
 
-<img src="https://streak-stats.demolab.com?user=Festivemena&theme=transparent&hide_border=true&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=FFFFFF&dates=888888" width="85%" /></div>---
-
-"07" — Let's Connect
-
-I'm interested in collaborating with engineers, developers, researchers, founders and innovators working on meaningful technology.
-
-Whether it's software engineering, embedded development, robotics, automation or an ambitious hardware project, I'm always interested in exploring what's possible.
+Let's connect and create something meaningful.
 
 <div align="center"><a href="https://oxf3stus.exhibot.cc/">
-  <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black" />
+<img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-ED1C24?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a><br/><br/>
 
-<a href="https://github.com/Festivemena">GitHub</a> ·
-<a href="https://x.com/OxF3stus">X / Twitter</a> ·
-<a href="https://oxf3stus.exhibot.cc/">Portfolio</a>
+<a href="https://github.com/Festivemena">GITHUB</a>  · 
+<a href="https://x.com/OxF3stus">X</a>  · 
+<a href="https://oxf3stus.exhibot.cc/">PORTFOLIO</a>
 
 <br/><br/>
 
-Building beyond boundaries. Engineering what's next.
+OXF3STUS © ENGINEERING WHAT'S NEXT.
 
-<br/><img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:101820,100:050505&height=100&section=footer" width="100%" /></div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:800000,50:ED1C24,100:080808&height=100&section=footer" width="100%" /></div>
