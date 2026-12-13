@@ -1,24 +1,29 @@
-<div align="center"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./full%20(%20white%20).png">
-  <source media="(prefers-color-scheme: light)" srcset="./full%20(%20stroke%20).png">
-  <img src="./full%20(%20stroke%20).png" width="300" alt="OxF3stus Logo">
-</picture><br/><img src="./red%20mascot.png" width="190" alt="OxF3stus Red Fox Mascot"><br/>SOFTWARE ENGINEER · HARDWARE ENGINEER · ROBOTICS BUILDER
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./full%20(%20white%20).png">
+    <source media="(prefers-color-scheme: light)" srcset="./full%20(%20stroke%20).png">
+    <img src="./full%20(%20stroke%20).png" width="300" alt="OxF3stus Logo">
+  </picture>
+  <br/>
+  <img src="./red%20mascot.png" width="190" alt="OxF3stus Red Fox Mascot">
+  <br/>
+  SOFTWARE ENGINEER · HARDWARE ENGINEER · ROBOTICS BUILDER  <br/>
+  Engineering beyond boundaries.Building intelligent software, developing hardware systems, and bringing robotics to life.
 
-Engineering beyond boundaries.
+<br/><br/>
 
-Building intelligent software, developing hardware systems, and bringing robotics to life.
+  <a href="https://oxf3stus.exhibot.cc/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-ED1C24?style=for-the-badge&logo=firefoxbrowser&logoColor=white" />
+  </a>
+  <a href="https://github.com/Festivemena">
+    <img src="https://img.shields.io/badge/GITHUB-171717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://x.com/OxF3stus">
+    <img src="https://img.shields.io/badge/FOLLOW-171717?style=for-the-badge&logo=x&logoColor=white" />
+  </a><br/><br/>
 
-<br/><a href="https://oxf3stus.exhibot.cc/">
-<img src="https://img.shields.io/badge/PORTFOLIO-ED1C24?style=for-the-badge&logo=firefoxbrowser&logoColor=white" />
-</a>
-<a href="https://github.com/Festivemena">
-<img src="https://img.shields.io/badge/GITHUB-171717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://x.com/OxF3stus">
-<img src="https://img.shields.io/badge/FOLLOW-171717?style=for-the-badge&logo=x&logoColor=white" />
-</a><br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Festivemena&style=flat-square&color=ED1C24&label=PROFILE+VIEWS" /></div>---
+  <img src="https://komarev.com/ghpvc/?username=Festivemena&style=flat-square&color=ED1C24&label=PROFILE+VIEWS" />
+</div>---
 
 "01 / ABOUT ME"
 
@@ -36,7 +41,8 @@ I build things. I understand how they work. Then I make them better.
 
 <table>
 <tr>
-<td width="33%" valign="top"><h3 align="center">SOFTWARE</h3>Building digital products and intelligent systems.
+<td width="33%" valign="top">
+<h3 align="center">SOFTWARE</h3>Building digital products and intelligent systems.
 
 - Full-Stack Development
 - Backend Engineering
@@ -47,7 +53,8 @@ I build things. I understand how they work. Then I make them better.
 - Automation
 
 </td>
-<td width="33%" valign="top"><h3 align="center">HARDWARE</h3>Designing and developing electronic systems.
+<td width="33%" valign="top">
+<h3 align="center">HARDWARE</h3>Designing and developing electronic systems.
 
 - Embedded Systems
 - PCB Design
@@ -58,7 +65,8 @@ I build things. I understand how they work. Then I make them better.
 - Prototyping
 
 </td>
-<td width="33%" valign="top"><h3 align="center">ROBOTICS</h3>Connecting intelligence with the physical world.
+<td width="33%" valign="top">
+<h3 align="center">ROBOTICS</h3>Connecting intelligence with the physical world.
 
 - Robotics Development
 - Control Systems
@@ -104,17 +112,19 @@ Exploring market creation, automated market makers, probability pricing, trading
 
 "React" "TypeScript" "Node.js" "Express" "PostgreSQL" "Supabase"
 
-"Explore TAG →" (https://tag-rho-five.vercel.app/)
+"Explore TAG →" (https://tag.exhibot.cc/)
 
 ---
 
-⚙️ TAG — Assistive Technology
+💳 TentsFi — Web3 & Fintech
 
-An accessibility-focused engineering initiative developing intelligent mobility assistance.
+Product development at the intersection of decentralized technology and financial products.
 
-Exploring sensor-driven navigation using time-of-flight sensing, inertial measurement, haptic feedback and embedded processing.
+Exploring the engineering of modern financial experiences through product development, backend integration, decentralized infrastructure and technical implementation.
 
-"STM32" "VL53L5CX" "Embedded C" "Sensor Fusion"
+"Web3" "Fintech" "Product Engineering" "Software Development" "Decentralized Infrastructure"
+
+"Explore TENTSfi →" (https://tents.exhibot.cc/)
 
 ---
 
@@ -138,9 +148,12 @@ Developing electromechanical robotic systems involving wireless control, motor d
 
 "05 / GITHUB ANALYTICS"
 
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=Festivemena&show_icons=true&hide_border=true&bg_color=080808&title_color=ED1C24&icon_color=ED1C24&text_color=FFFFFF&rank_icon=github" width="49%" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Festivemena&layout=compact&hide_border=true&bg_color=080808&title_color=ED1C24&text_color=FFFFFF" width="49%" /><br/><br/>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Festivemena&show_icons=true&hide_border=true&bg_color=080808&title_color=ED1C24&icon_color=ED1C24&text_color=FFFFFF&rank_icon=github" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Festivemena&layout=compact&hide_border=true&bg_color=080808&title_color=ED1C24&text_color=FFFFFF" width="49%" /><br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=Festivemena&theme=dark&hide_border=true&background=080808&ring=ED1C24&fire=ED1C24&currStreakLabel=ED1C24" width="85%" /></div>---
+  <img src="https://streak-stats.demolab.com?user=Festivemena&theme=dark&hide_border=true&background=080808&ring=ED1C24&fire=ED1C24&currStreakLabel=ED1C24" width="85%" />
+</div>---
 
 "06 / ENGINEERING MINDSET"
 
@@ -162,9 +175,10 @@ Interested in engineering, technology, robotics, automation, open-source develop
 
 Let's connect and create something meaningful.
 
-<div align="center"><a href="https://oxf3stus.exhibot.cc/">
-<img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-ED1C24?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a><br/><br/>
+<div align="center">
+  <a href="https://oxf3stus.exhibot.cc/">
+    <img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-ED1C24?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a><br/><br/>
 
 <a href="https://github.com/Festivemena">GITHUB</a> ·
 <a href="https://x.com/OxF3stus">X</a> ·
@@ -174,4 +188,5 @@ Let's connect and create something meaningful.
 
 OXF3STUS © ENGINEERING WHAT'S NEXT.
 
-<br/><img src="https://capsule-render.vercel.app/api?type=waving&color=0:800000,50:ED1C24,100:080808&height=100&section=footer" width="100%" /></div>
+  <br/>  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:800000,50:ED1C24,100:080808&height=100&section=footer" width="100%" />
+</div>
